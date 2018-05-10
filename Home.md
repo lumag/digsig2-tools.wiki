@@ -1,4 +1,4 @@
-# Digtal Signed ELF files
+# Digtally Signed ELF files
 
 ## Motivation
 
