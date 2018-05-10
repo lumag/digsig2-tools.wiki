@@ -27,6 +27,13 @@ I'm considering following options for signature placement:
  - Separate files, which are located next to ELF files in question. This will require additional VFS lookups to locate and load signature. Also this scenario has troubles with updating software on a target system, since signatures have to be updated in tight connection with signed software.
  - Extended attributes (like IMA). This will allow one to extend the system to check data files in addition to checking the programs and libraries. However to properly support this option we might require to change package managers/implement additional hooks to set xattrs.
 
+### Root CA placement
+
+- The easies way to provide Root CA certificate is to bundle it in signed kernel image. Image signature will be verified by the bootloader.
+- Alternative options might involve Authenticated variables from UEFI
+- or using TPM
+- ???? 
+
 ### Signature revocation
 
 The ability to revoke a signature is as importand as an ability to sign the software. System administrator might want to revoke signatures because of individual software becoming unwanted on the target system (revoking single signature) or because of the signing key becoming unsecure (revoking key certificate).
@@ -51,3 +58,4 @@ lowering the overall system performance. To neutralize this effect, it might be 
 * [IMA](http://linux-ima.sourceforge.net/), [IMA Gentoo Wiki](https://wiki.gentoo.org/wiki/Integrity_Measurement_Architecture)
 * [SignElf](https://sourceforge.net/projects/signelf/)
 * [Solaris ELF Signatures](https://blogs.oracle.com/solaris/elfsign-object-signing-on-solaris-v2)
+* [Windows Authenticode Portable Executable Signature Format](http://download.microsoft.com/download/9/c/5/9c5b2167-8017-4bae-9fde-d599bac8184a/Authenticode_PE.docx)
