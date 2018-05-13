@@ -28,6 +28,6 @@
 - Kernel:
   - Use [modified kernel](https://github.com/lumag/digsig2-linux)
   - Enable `CONFIG_SECURITY_DIGSIG2`
-  - Pass path to ca.crt as CONFIG_DIGSIG2_TRUSTED_KEYS
+  - Pass path to `ca.crt` as `CONFIG_DIGSIG2_TRUSTED_KEYS`
   - Pass `security=digsig init=/bin/bash` as boot parameters
   - Signed binaries and libraries will work. Unsigned ones will segfault
