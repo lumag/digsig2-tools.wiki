@@ -10,6 +10,7 @@ DigSig project stopped being developed back in 2009. bsign supports only Elf32 b
 IMA appraisal implements ability to sign executables, however it is a part of separate large project, which complicates system setup quite a lot.
 
 [Design](https://github.com/lumag/digsig2-tools/wiki/Design)
+
 [Status](https://github.com/lumag/digsig2-tools/wiki/Status)
 
 
