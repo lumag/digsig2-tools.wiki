@@ -20,7 +20,7 @@ A list of further ideas without any specific target or implementation plan/deadl
 * Support containers with unsigned binaries.
 * Support trusted/untrusted filesystems. Each file on trusted filesystem should be signed (in detached sig or xattr). Opening file on trusted FS requires valid signature.
 * Integration with distributions.
-* More certificate attribute processing (like CA and pathLen).
+* More certificate attribute processing (like basicConstraints).
 
 ## Links
 * [DigSig/DSI](http://disec.sourceforge.net/)
