@@ -13,6 +13,14 @@ IMA appraisal implements ability to sign executables, however it is a part of se
 
 [Status](https://github.com/lumag/digsig2-tools/wiki/Status)
 
+## Further ideas
+
+A list of further ideas without any specific target or implementation plan/deadline
+
+* Support containers with unsigned binaries.
+* Support trusted/untrusted filesystems. Each file on trusted filesystem should be signed (in detached sig or xattr). Opening file on trusted FS requires valid signature.
+* Integration with distributions.
+* More certificate attribute processing (like CA and pathLen).
 
 ## Links
 * [DigSig/DSI](http://disec.sourceforge.net/)
